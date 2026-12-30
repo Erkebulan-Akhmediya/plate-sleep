@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/street_median.glb" id="1_w1gux"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j5vtf"]
+size = Vector3(8, 0.5, 0.6)
+
+[node name="Median" type="StaticBody3D" unique_id=1221115990]
+
+[node name="Model" parent="." unique_id=1480401515 instance=ExtResource("1_w1gux")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=236094554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+shape = SubResource("BoxShape3D_j5vtf")

@@ -1,0 +1,17 @@
+# Godot: cache it rebuilds by itself, and exported builds
+.godot/
+*.translation
+export_credentials.cfg
+/game/build/
+
+# Blender: automatic backups and autosaves
+*.blend[0-9]*
+*.blend@
+
+# Rendered videos (can be rendered again)
+*.mp4
+
+# System files
+.DS_Store
+Thumbs.db
+*~

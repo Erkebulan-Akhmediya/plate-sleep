@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/street_kerb_pavement.glb" id="1_4bf5m"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_4u2ec"]
+points = PackedVector3Array(-4, 0, -4.2, 4, 0, -4.2, -4, 0.12, -3.98, 4, 0.12, -3.98, -4, 0.12, 4, 4, 0.12, 4, -4, -0.4, -4.2, 4, -0.4, -4.2, -4, -0.4, 4, 4, -0.4, 4)
+
+[node name="KerbPavement" type="StaticBody3D" unique_id=952968251]
+
+[node name="Model" parent="." unique_id=1729524022 instance=ExtResource("1_4bf5m")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=835741631]
+shape = SubResource("ConvexPolygonShape3D_4u2ec")

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/street_pavement_edge.glb" id="1_rtns4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ebdfk"]
+size = Vector3(8, 0.5, 1.6)
+
+[node name="PavementEdge" type="StaticBody3D" unique_id=1299588127]
+
+[node name="Model" parent="." unique_id=478998174 instance=ExtResource("1_rtns4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2052907171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+shape = SubResource("BoxShape3D_ebdfk")

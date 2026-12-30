@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/house_5.glb" id="1_0750l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ssdpm"]
+size = Vector3(9, 14.05, 11)
+
+[node name="House5" type="StaticBody3D" unique_id=2025265955]
+
+[node name="Model" parent="." unique_id=909705358 instance=ExtResource("1_0750l")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1926398591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.025, -5.5)
+shape = SubResource("BoxShape3D_ssdpm")
